@@ -107,6 +107,41 @@ export const featured = [
     ],
   },
   {
+    name: "Owlee",
+    href: "https://owlee.io?ref=coollabs",
+    domain: "owlee.io",
+    logo: "/images/projects/owlee.svg",
+    brand: "#3171f5",
+    brandText: "#93b4ff",
+    tagline: "Keep an eye on everything you run.",
+    description:
+      "The best parts of PostHog, Sentry, Better Stack, Statuspage and Datadog in one self-hosted monitoring app.",
+    stats: [
+      { value: "New", label: "and open source" },
+      { value: "One Go binary", label: "with SQLite or Postgres" },
+    ],
+    screenshots: [
+      {
+        src: "/images/screenshots/owlee-dashboard.webp",
+        title: "Everything on one screen",
+        text: "Monitors, incidents, errors and traffic together, so you see what is wrong first.",
+        alt: "Owlee home dashboard with monitor stats, an open incident, recent errors and traffic",
+      },
+      {
+        src: "/images/screenshots/owlee-monitor.webp",
+        title: "Uptime you can trust",
+        text: "HTTP and TCP monitors with 90-day uptime, latency charts and alerts by email, webhooks, Slack and Discord.",
+        alt: "Owlee monitor page for Coolify API with 90-day uptime bars and a latency chart",
+      },
+      {
+        src: "/images/screenshots/owlee-status-page.webp",
+        title: "Tell your users first",
+        text: "Public status pages with components, maintenance windows and incident updates, on your own domain.",
+        alt: "Owlee public status page with components, uptime bars, maintenance and incidents",
+      },
+    ],
+  },
+  {
     name: "Shoutrrr",
     href: "https://shoutrrr.com?ref=coollabs",
     domain: "shoutrrr.com",
