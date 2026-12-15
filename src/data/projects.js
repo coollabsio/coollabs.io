@@ -10,7 +10,7 @@ export const featured = [
     brandText: "oklch(72% 0.17 289)",
     tagline: "Self-hosting with superpowers.",
     description:
-      "An open-source and self-hostable alternative to Heroku, Netlify and Vercel. Deploy apps, databases and 280+ one-click services to your own servers.",
+      "An open-source and self-hostable alternative to Heroku, Netlify and Vercel. Deploy apps, databases and 360+ one-click services to your own servers.",
     stats: [
       { value: "Thousands", label: "of Cloud users" },
       { value: "Hundreds of thousands", label: "of self-hosted instances" },
